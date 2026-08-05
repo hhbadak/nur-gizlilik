@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nûr — Gizlilik Politikası</title>
+<meta name="description" content="Nûr — Huzurlu Yaşam uygulamasının gizlilik politikası.">
+
+<style>
+  /* Marka başlık fontu. Google Fonts yerine dosya bu depodan sunulur;
+     böylece sayfa ziyaretçinin IP'sini üçüncü bir tarafa göndermez. */
+  @font-face {
+    font-family: 'DM Serif Display';
+    src: url('DMSerifDisplay-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  :root {
+    --olive: #55663E;
+    --cream: #EEE8DB;
+    --card: #F7F4ED;
+    --ink: #2C3122;
+    --ink-soft: #5A6150;
+    --line: #DAD2C2;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                 'Helvetica Neue', Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 22px 72px;
+  }
+
+  header {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 26px;
+    margin-bottom: 34px;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    color: var(--olive);
+    font-size: 2.3rem;
+    line-height: 1.2;
+    margin: 0 0 14px;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    color: var(--olive);
+    font-size: 1.45rem;
+    line-height: 1.3;
+    margin: 44px 0 12px;
+  }
+
+  /* Künye: etiket/değer çiftleri, dar ekranda alt alta iner. */
+  .meta {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .meta div { margin-bottom: 4px; }
+  .meta strong { color: var(--ink); font-weight: 600; }
+
+  .lead {
+    background: var(--card);
+    border-left: 3px solid var(--olive);
+    border-radius: 0 10px 10px 0;
+    padding: 18px 20px;
+    margin: 0 0 8px;
+  }
+  .lead p { margin: 0 0 12px; }
+  .lead p:last-child { margin-bottom: 0; }
+
+  p { margin: 0 0 16px; }
+
+  ul { padding-left: 22px; margin: 0 0 16px; }
+  li { margin-bottom: 10px; }
+
+  strong { font-weight: 600; }
+
+  a {
+    color: var(--olive);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    /* Uzun bağlantılar dar ekranda taşmasın. */
+    word-break: break-word;
+  }
+  a:hover { text-decoration: none; }
+
+  footer {
+    margin-top: 52px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .wrap { padding: 30px 18px 56px; }
+    h1 { font-size: 1.85rem; }
+    h2 { font-size: 1.25rem; margin-top: 36px; }
+  }
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Nûr — Gizlilik Politikası</h1>
+  <div class="meta">
+    <div><strong>Son güncelleme:</strong> 5 Ağustos 2026</div>
+    <div><strong>Uygulama:</strong> Nûr — Huzurlu Yaşam</div>
+    <div><strong>Geliştirici:</strong> Badak Medya</div>
+    <div><strong>İletişim:</strong> <a href="mailto:bilgi@badakmedya.com">bilgi@badakmedya.com</a></div>
+  </div>
+</header>
+
+<div class="lead">
+  <p>Bu gizlilik politikası, Nûr — Huzurlu Yaşam (&ldquo;uygulama&rdquo;) uygulamasının hangi bilgileri işlediğini, bu bilgilerin nasıl kullanıldığını ve haklarınızı açıklar. Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olursunuz.</p>
+  <p>Nûr, mümkün olan en az veriyle çalışacak şekilde tasarlanmıştır. Kişisel bilgilerinizin büyük kısmı yalnızca cihazınızda kalır ve tarafımıza veya üçüncü taraflara gönderilmez.</p>
+</div>
+
+<h2>1. Cihazınızda kalan, tarafımıza gönderilmeyen bilgiler</h2>
+<p>Aşağıdaki bilgiler yalnızca cihazınızda saklanır; sunucularımıza aktarılmaz, tarafımızca görülmez veya toplanmaz. Konum bilginiz için işletim sistemi düzeyinde geçerli olan tek istisna, ilgili maddede ayrıca açıklanmıştır:</p>
+<ul>
+  <li><strong>Konum bilginiz:</strong> Namaz vakitlerini ve kıble yönünü doğru hesaplamak için cihazınızın konumu kullanılır. Bu hesaplama tamamen cihazınızda yapılır ve konumunuz tarafımıza gönderilmez; konum verisi sunucularımızda tutulmaz. Yalnızca bulunduğunuz yerin adını (örneğin &ldquo;Üsküdar, İstanbul&rdquo;) ekranda gösterebilmek için koordinatınız, cihazınızın işletim sistemi tarafından ilgili adres çözümleme servisine iletilebilir &mdash; Android&rsquo;de Google, iOS&rsquo;ta Apple. Bu iletimi uygulama değil işletim sistemi yapar; söz konusu servisin veri uygulamaları ilgili sağlayıcının kendi gizlilik politikasına tabidir. Bu adım başarısız olursa yalnızca yer adı görünmez, namaz vakitleri çalışmaya devam eder.</li>
+  <li><strong>Programınız ve alışkanlıklarınız:</strong> Oluşturduğunuz günlük program, tamamladığınız adımlar ve ilerleme kayıtları yalnızca cihazınızda tutulur.</li>
+  <li><strong>Aile bilgileri:</strong> Eklediğiniz aile üyesi adları ve ilgili kayıtlar yalnızca cihazınızda saklanır.</li>
+  <li><strong>Tercihleriniz:</strong> Bildirim ayarları, seçtiğiniz ses ve diğer uygulama tercihleri cihazınızda tutulur.</li>
+</ul>
+<p>Bu verileri silmek isterseniz, uygulamayı cihazınızdan kaldırmanız yeterlidir; ilgili tüm veriler cihazınızla birlikte silinir.</p>
+
+<h2>2. Reklamlar aracılığıyla işlenen bilgiler</h2>
+<p>Uygulama, ücretsiz kalabilmek için sınırlı ve sade biçimde reklam gösterir. Reklamlar yalnızca &ldquo;Keşfet&rdquo; bölümünde yer alır; namaz vakitleri, dua ve âyet içerikleri gibi bölümlerde reklam gösterilmez.</p>
+<p>Reklamlar <strong>Google AdMob</strong> hizmeti üzerinden sunulur. AdMob, reklamları sunabilmek için bazı bilgileri işleyebilir:</p>
+<ul>
+  <li><strong>Reklam kimliği (Advertising ID / AAID):</strong> Cihazınıza atanmış, sıfırlanabilen bir reklam tanımlayıcısı.</li>
+  <li><strong>Yaklaşık konum ve cihaz bilgileri:</strong> Reklamların bölgeye uygun sunulması ve ölçümü için.</li>
+  <li><strong>Reklam etkileşimi:</strong> Reklamların gösterimi ve etkileşimiyle ilgili teknik veriler.</li>
+</ul>
+<p>Bu veriler Google tarafından, Google&rsquo;ın kendi gizlilik politikası kapsamında işlenir. Google&rsquo;ın veri uygulamaları hakkında bilgi için: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+<p>Avrupa Birliği ve benzeri bölgelerdeki kullanıcılara, kişiselleştirilmiş reklamlar için bir <strong>onay (rıza) ekranı</strong> gösterilir. Dilerseniz kişiselleştirilmemiş reklamları tercih edebilirsiniz. Ayrıca cihazınızın ayarlarından reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları sınırlayabilirsiniz.</p>
+
+<h2>3. İnternet kullanımı</h2>
+<p>Uygulamanın temel işlevleri (namaz vakitleri, hicri takvim, kıble, program ve sesli okuma) internet bağlantısı olmadan çalışır. Uygulamanın kendi kurduğu internet bağlantısı yalnızca reklamların sunulması içindir.</p>
+<p>Bunun dışında, bulunduğunuz yerin adını gösterebilmek için yapılan adres çözümleme işlemi cihazınızın işletim sistemi tarafından gerçekleştirilir ve bu işlem de internet gerektirebilir (bkz. 1. madde). Sesli okuma özelliği cihazınızdaki seslendirme motorunu kullanır; bazı motorlar gelişmiş sesler için kendi bağlantılarını kurabilir. Her iki durumda da bağlantıyı uygulama değil, cihazınızın işletim sistemi veya seçili sistem bileşeni kurar.</p>
+
+<h2>4. Bildirimler</h2>
+<p>Uygulama, seçtiğiniz vakitlerde ve tercihlerinize bağlı olarak cihazınızda yerel bildirimler gösterebilir. Bu bildirimler cihazınızda planlanır; içerikleri tarafımıza gönderilmez. Bildirimleri istediğiniz zaman uygulama içinden veya cihaz ayarlarından kapatabilirsiniz.</p>
+
+<h2>5. Çocukların gizliliği</h2>
+<p>Uygulama tüm aile için tasarlanmıştır ve çocuklara yönelik uygunsuz içerik barındırmaz. Bilerek 13 yaş altı çocuklardan kişisel veri toplamayız. Reklamlar, uygun içerik ayarlarıyla sunulur.</p>
+
+<h2>6. Veri güvenliği</h2>
+<p>Kişisel verilerinizin büyük kısmı yalnızca cihazınızda kaldığından, bu veriler cihazınızın güvenlik önlemleriyle korunur. Tarafımızca tutulan bir kullanıcı hesabı veya kişisel veri sunucusu bulunmamaktadır.</p>
+
+<h2>7. Haklarınız</h2>
+<p>Verilerinizin büyük kısmı cihazınızda olduğundan, bunları uygulama içinden veya uygulamayı kaldırarak yönetebilir ya da silebilirsiniz. Reklamlarla ilgili tercihlerinizi cihaz ayarlarınızdan ve reklam onay ekranından yönetebilirsiniz. Sorularınız için bizimle iletişime geçebilirsiniz.</p>
+
+<h2>8. Bu politikadaki değişiklikler</h2>
+<p>Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişikliklerde uygulama içinde veya bu sayfada güncel tarihle bilgilendirme yapılır.</p>
+
+<h2>9. İletişim</h2>
+<p>Gizlilikle ilgili her türlü soru ve talebiniz için:<br>
+<strong>Badak Medya</strong> — <a href="mailto:bilgi@badakmedya.com">bilgi@badakmedya.com</a></p>
+
+<footer>
+  Nûr — Huzurlu Yaşam · Badak Medya
+</footer>
+
+</div>
+</body>
+</html>
